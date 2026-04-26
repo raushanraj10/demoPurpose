@@ -6,7 +6,7 @@ const HelpPopup = () => {
 
   return (
     <>
-      {/* Floating Help Button */}
+      
       <button
         onClick={() => setShow(true)}
         className="fixed bottom-24 right-8 z-50 rounded-full bg-teal-600 text-white p-3 shadow-lg hover:bg-teal-700 transition-transform duration-300 hover:scale-110"
@@ -15,7 +15,7 @@ const HelpPopup = () => {
         <Headphones size={24} />
       </button>
 
-      {/* Popup Card */}
+      
       {show && (
         <div
           className="fixed bottom-30 right-22 w-72 bg-white rounded-2xl shadow-2xl border border-gray-200 p-4 z-[1001]"
@@ -54,7 +54,7 @@ const HelpPopup = () => {
         </div>
       )}
 
-      {/* Slide Animation */}
+     
       <style>{`
         @keyframes slideUp {
           from { transform: translateY(20px); opacity: 0; }

@@ -39,11 +39,11 @@ const Testimonials = () => {
 
   return (
     <section id="testimonials" className="relative bg-gradient-to-br from-teal-50 via-white to-cyan-50 py-10 overflow-hidden">
-      {/* Decorative accents */}
+      
       <div className="absolute top-0 left-0 w-64 h-64 bg-teal-200/20 rounded-full blur-2xl"></div>
       <div className="absolute bottom-0 right-0 w-80 h-44 bg-cyan-200/20 rounded-full blur-3xl"></div>
       <div className="container mx-auto relative z-10 px-6 sm:px-10">
-        {/* Testimonials header */}
+       
         <div className="text-center mb-12">
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
             Patient <span className="bg-gradient-to-r from-teal-500 to-cyan-500 bg-clip-text text-transparent">Stories</span>
@@ -52,7 +52,7 @@ const Testimonials = () => {
             Real experiences. Real results. See what patients and families say about Dr. Consultation.
           </p>
         </div>
-        {/* Testimonial card and carousel */}
+        
         <div className="max-w-xl mx-auto flex flex-col items-center relative">
           <div className="bg-white rounded-3xl shadow-xl border border-teal-100 p-8 min-h-[270px] relative flex flex-col justify-between">
             <div>
@@ -61,7 +61,7 @@ const Testimonials = () => {
                 "{testimonials[idx].text}"
               </p>
             </div>
-            {/* User photo, name and title aligned horizontally at bottom */}
+          
             <div className="flex items-center gap-4 mt-8 ">
               <img
                 src={testimonials[idx].photo}
@@ -74,9 +74,9 @@ const Testimonials = () => {
               </div>
             </div>
           </div>
-          {/* Carousel controls */}
+         
           
-          {/* Dots */}
+         
           <div className="flex gap-2 mt-6 justify-center">
             {testimonials.map((_, tIdx) => (
               <button

@@ -7,83 +7,172 @@ import {
   HeartPulse,
 } from "lucide-react";
 
+import asthma from "../assets/images/asthma.jpg"
+import bp from "../assets/images/bp.jpg"
+import breath_issue from "../assets/images/breath_issue.jpg"
+import breathing_emergency from "../assets/images/breathing_emergency.jpg"
+import cold_cough from "../assets/images/cold_cough.jpg"
+import constipation from "../assets/images/constipation.jpg"
+import diabetes from "../assets/images/diabetes.jpg"
+import fever from "../assets/images/fever.jpg"
+import heart_attack from "../assets/images/heart_attack.jpg"
+import heart_failure from "../assets/images/heart_failure.jpg"
+import icu from "../assets/images/icu.jpg"
+import jaundice from "../assets/images/jaundice.jpg"
+import kidney from "../assets/images/kidney.jpg"
+import malaria from "../assets/images/malaria.jpg"
+import vomit from "../assets/images/vomit.jpg"
+
 const Treatments = () => {
   const [activeCategory, setActiveCategory] = useState("all");
 
   const treatments = [
-    {
-      image: "https://images.pexels.com/photos/7088531/pexels-photo-7088531.jpeg?auto=compress&cs=tinysrgb&w=600",
-      title: "Stroke Management",
-      category: "emergency",
-      description: "Comprehensive acute stroke care including thrombolysis, mechanical thrombectomy, and rehabilitation planning.",
-      features: ["24/7 Emergency Care", "Advanced Imaging", "Rehabilitation Support"],
-      color: "from-red-500 to-orange-500",
-    },
-    {
-      image: "https://images.pexels.com/photos/8460157/pexels-photo-8460157.jpeg?auto=compress&cs=tinysrgb&w=600",
-      title: "Epilepsy & Seizures",
-      category: "chronic",
-      description: "Expert diagnosis and treatment of all types of seizure disorders with personalized medication management.",
-      features: ["EEG Monitoring", "Medication Management", "Lifestyle Counseling"],
-      color: "from-yellow-500 to-amber-500",
-    },
-    {
-      image: "https://images.pexels.com/photos/7551662/pexels-photo-7551662.jpeg?auto=compress&cs=tinysrgb&w=600",
-      title: "Movement Disorders",
-      category: "chronic",
-      description: "Specialized care for Parkinson's disease, tremors, dystonia, and other movement-related conditions.",
-      features: ["Parkinson's Care", "Tremor Treatment", "Botox Therapy"],
-      color: "from-teal-500 to-cyan-500",
-    },
-    
-    {
-      image: "https://images.pexels.com/photos/7551679/pexels-photo-7551679.jpeg?auto=compress&cs=tinysrgb&w=600",
-      title: "Neuromuscular Disorders",
-      category: "specialized",
-      description: "Comprehensive care for conditions affecting nerves, muscles, and neuromuscular junction.",
-      features: ["EMG Testing", "Nerve Conduction", "Physical Therapy"],
-      color: "from-green-500 to-emerald-500",
-    },
-    {
-      image: "https://images.pexels.com/photos/3768131/pexels-photo-3768131.jpeg?auto=compress&cs=tinysrgb&w=600",
-      title: "Dementia & Memory",
-      category: "chronic",
-      description: "Early detection and management of Alzheimer's, dementia, and cognitive decline.",
-      features: ["Cognitive Testing", "Memory Care", "Family Counseling"],
-      color: "from-violet-500 to-purple-500",
-    },
-    {
-      image: "https://images.pexels.com/photos/4021775/pexels-photo-4021775.jpeg?auto=compress&cs=tinysrgb&w=600",
-      title: "Multiple Sclerosis",
-      category: "specialized",
-      description: "Long-term management of MS with disease-modifying therapies and symptom control.",
-      features: ["Disease Monitoring", "Immunotherapy", "Symptom Management"],
-      color: "from-pink-500 to-rose-500",
-    },
-    {
-      image: "https://images.pexels.com/photos/7551655/pexels-photo-7551655.jpeg?auto=compress&cs=tinysrgb&w=600",
-      title: "Neuropathy",
-      category: "chronic",
-      description: "Treatment of peripheral nerve damage causing pain, numbness, and weakness.",
-      features: ["Pain Management", "Nerve Testing", "Treatment Plans"],
-      color: "from-orange-500 to-red-500",
-    },
-    {
-      image: "https://images.pexels.com/photos/4021773/pexels-photo-4021773.jpeg?auto=compress&cs=tinysrgb&w=600",
-      title: "General Neurology",
-      category: "general",
-      description: "Comprehensive evaluation and treatment of all neurological conditions and symptoms.",
-      features: ["Full Assessment", "Diagnostic Testing", "Treatment Planning"],
-      color: "from-cyan-500 to-blue-500",
-    },
-  ];
+  
+  {
+    image: diabetes,
+    title: "Diabetes Care",
+    category: "chronic",
+    description: "Management of high blood sugar levels to prevent long-term complications.",
+    features: ["Sugar Monitoring", "Insulin Therapy", "Diet Control"],
+    color: "from-red-500 to-orange-500",
+  },
+  {
+    image: bp,
+    title: "Blood Pressure & Thyroid",
+    category: "chronic",
+    description: "Treatment of hypertension and thyroid imbalances with regular monitoring.",
+    features: ["BP Monitoring", "Hormone Tests", "Medication"],
+    color: "from-yellow-500 to-amber-500",
+  },
+  {
+    image: asthma,
+    title: "Asthma & COPD",
+    category: "chronic",
+    description: "Long-term breathing disorder management to improve lung function.",
+    features: ["Inhaler Support", "Lung Tests", "Emergency Care"],
+    color: "from-teal-500 to-cyan-500",
+  },
+  {
+    image: kidney,
+    title: "Kidney & Liver Care",
+    category: "chronic",
+    description: "Treatment for kidney-related issues and liver diseases including jaundice.",
+    features: ["Kidney Tests", "Liver Function", "Medical Support"],
+    color: "from-green-500 to-emerald-500",
+  },
+
+  
+  {
+    image: heart_attack,
+    title: "Heart & Chest Care",
+    category: "heart_lung",
+    description: "Evaluation and treatment of chest pain and heart-related conditions.",
+    features: ["ECG", "Heart Monitoring", "Emergency Support"],
+    color: "from-violet-500 to-purple-500",
+  },
+  {
+    image: breath_issue,
+    title: "Breathing & Lung Issues",
+    category: "heart_lung",
+    description: "Care for shortness of breath, pneumonia, and respiratory infections.",
+    features: ["Oxygen Therapy", "Chest X-ray", "Respiratory Care"],
+    color: "from-indigo-500 to-blue-500",
+  },
+  {
+    image: heart_failure,
+    title: "Heart Failure Management",
+    category: "heart_lung",
+    description: "Advanced care for patients with heart failure and chronic cardiac issues.",
+    features: ["Cardiac Monitoring", "Medication", "Lifestyle Care"],
+    color: "from-pink-500 to-rose-500",
+  },
+
+
+  {
+    image: constipation,
+    title: "Acidity & Gas Issues",
+    category: "digestive",
+    description: "Treatment for acidity, gas, and digestive discomfort.",
+    features: ["Diet Plan", "Medication", "Lifestyle Advice"],
+    color: "from-orange-500 to-red-500",
+  },
+  {
+    image: vomit,
+    title: "Vomiting & Diarrhea",
+    category: "digestive",
+    description: "Care for dehydration, infections, and stomach-related illness.",
+    features: ["Fluid Therapy", "Medication", "Diagnosis"],
+    color: "from-yellow-500 to-amber-500",
+  },
+  {
+    image: constipation,
+    title: "Constipation & Weight Loss",
+    category: "digestive",
+    description: "Treatment for chronic constipation and unexplained weight loss.",
+    features: ["Gut Health", "Screening", "Diet Care"],
+    color: "from-teal-500 to-cyan-500",
+  },
+
+ 
+  {
+    image: icu,
+    title: "Emergency & ICU Care",
+    category: "emergency",
+    description: "Immediate treatment for severe infections, low BP, unconsciousness, and sepsis.",
+    features: ["24/7 ICU", "Critical Care", "Life Support"],
+    color: "from-red-600 to-orange-600",
+  },
+  {
+    image: breathing_emergency,
+    title: "Breathing Emergencies",
+    category: "emergency",
+    description: "Urgent care for breathing difficulty and respiratory distress.",
+    features: ["Ventilator Support", "Oxygen Supply", "Rapid Response"],
+    color: "from-purple-500 to-pink-500",
+  },
+
+ 
+  {
+    image:fever,
+    title: "Fever & Viral Infections",
+    category: "general",
+    description: "Treatment for fever, viral infections, and seasonal illnesses.",
+    features: ["Diagnosis", "Medication", "Recovery Care"],
+    color: "from-cyan-500 to-blue-500",
+  },
+  {
+    image: malaria,
+    title: "Typhoid, Dengue & Malaria",
+    category: "general",
+    description: "Diagnosis and treatment of mosquito-borne and infectious diseases.",
+    features: ["Blood Tests", "Monitoring", "Medication"],
+    color: "from-green-500 to-emerald-500",
+  },
+  {
+    image:cold_cough,
+    title: "Cold, Cough & Fatigue",
+    category: "general",
+    description: "Care for cough, cold, weakness, fatigue, and dizziness.",
+    features: ["Symptom Relief", "Medication", "Health Boost"],
+    color: "from-indigo-500 to-blue-500",
+  },
+  {
+  image: jaundice,
+  title: "Jaundice Treatment",
+  category: "digestive",
+  description: "Diagnosis and treatment of jaundice caused by liver dysfunction or infection.",
+  features: ["Liver Function Test", "Bilirubin Check", "Medical Treatment"],
+  color: "from-yellow-500 to-orange-500",
+}
+];
 
   const categories = [
-    { id: "all", label: "All Treatments", icon: Brain },
-    { id: "emergency", label: "Emergency Care", icon: AlertCircle },
-    { id: "chronic", label: "Chronic Conditions", icon: Activity },
-    { id: "specialized", label: "Specialized Care", icon: Stethoscope },
-    { id: "general", label: "General Care", icon: HeartPulse },
+    { id: "all", label: "All Services", icon: Brain },
+    { id: "chronic", label: "Chronic Diseases", icon: Activity },
+    { id: "heart_lung", label: "Heart & Lung Care", icon: HeartPulse },
+    { id: "digestive", label: "Stomach & Body", icon: Stethoscope },
+    { id: "emergency", label: "Emergency & ICU", icon: AlertCircle },
+    { id: "general", label: "Common Illness", icon: Activity },
   ];
 
   const filteredTreatments =
@@ -93,12 +182,12 @@ const Treatments = () => {
 
   return (
     <section id="treatments" className="relative py-10 bg-gradient-to-b from-gray-50 via-white to-gray-50 overflow-hidden">
-      {/* Background decorative elements */}
+     
       <div className="absolute top-40 left-0 w-96 h-96 bg-teal-200/20 rounded-full blur-3xl"></div>
       <div className="absolute bottom-40 right-0 w-96 h-96 bg-cyan-200/20 rounded-full blur-3xl"></div>
 
       <div className="relative z-10 container mx-auto px-6 sm:px-10">
-        {/* Section Header */}
+       
         <div className="text-center mb-12">
           
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
@@ -113,7 +202,7 @@ const Treatments = () => {
           </p>
         </div>
 
-        {/* Category Filter */}
+        
         <div className="flex flex-wrap justify-center gap-3 mb-16">
           {categories.map((category) => {
             const Icon = category.icon;
@@ -134,7 +223,7 @@ const Treatments = () => {
           })}
         </div>
 
-        {/* Treatments Grid */}
+        
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
           {filteredTreatments.map((treatment, index) => {
             return (
@@ -142,7 +231,7 @@ const Treatments = () => {
                 key={index}
                 className="group bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-transparent overflow-hidden hover:-translate-y-2"
               >
-                {/* Card Header with Image - IMAGE BIGGER */}
+               
                 <div className="relative h-64 overflow-hidden">
                   <img
                     src={treatment.image}
@@ -158,14 +247,14 @@ const Treatments = () => {
                   </div>
                 </div>
 
-                {/* Card Body - SMALLER */}
+               
                 <div className="p-4">
                   <p className="text-gray-600 leading-relaxed mb-2">
                     {treatment.description}
                   </p>
                 </div>
 
-                {/* Features List - COMPACT */}
+               
                 <div className="px-4 pb-8">
                   <div className="space-y-1">
                     {treatment.features.map((feature, idx) => (

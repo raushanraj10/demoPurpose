@@ -70,12 +70,12 @@ const BookAppointment = () => {
 
   return (
     <section className="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-teal-50 via-white to-cyan-50 py-24 sm:py-20 md:py-28 lg:py-40 px-4 sm:px-6 md:px-10">
-      {/* Background texture */}
+     
       <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/white-paper.png')] opacity-40 pointer-events-none"></div>
 
-      {/* Form container */}
+     
       <div className="relative z-10 w-full max-w-md sm:max-w-xl lg:max-w-3xl bg-white/70 backdrop-blur-xl border border-gray-200 rounded-3xl shadow-2xl p-6 sm:p-10 md:p-12 lg:p-14 transition-transform duration-300 hover:scale-[1.01]">
-        {/* Back Button */}
+      
         <button
           onClick={() => navigate("/")}
           className="mb-6 flex items-center gap-2 text-teal-600 hover:text-cyan-600 font-medium transition"
@@ -90,7 +90,7 @@ const BookAppointment = () => {
         </h2>
 
         <form onSubmit={handleSubmit} className="space-y-6 sm:space-y-8">
-          {/* Date */}
+         
           <div>
   <label className="flex items-center gap-2 text-gray-700 font-medium mb-2 text-sm sm:text-base">
     <Calendar className="w-5 h-5 text-cyan-600" /> Select Date
@@ -111,13 +111,13 @@ const BookAppointment = () => {
   required
   min={new Date().toISOString().split("T")[0]}
   className="w-full rounded-lg border border-gray-300 px-3 sm:px-4 py-2.5 sm:py-3 text-gray-900 focus:ring-2 focus:ring-cyan-600 focus:border-transparent transition-all"
-  onKeyDown={e => e.preventDefault()} // prevent manual typing but keep calendar popup working
+  onKeyDown={e => e.preventDefault()} 
 />
 
 </div>
 
 
-          {/* Time Slot */}
+          
           <div>
             <label className="flex items-center gap-2 text-gray-700 font-medium mb-2 text-sm sm:text-base">
               <Clock className="w-5 h-5 text-cyan-600" /> Select Time Slot
@@ -138,7 +138,7 @@ const BookAppointment = () => {
             </select>
           </div>
 
-          {/* Full Name */}
+       
           <div>
             <label className="flex items-center gap-2 text-gray-700 font-medium mb-2 text-sm sm:text-base">
               <User className="w-5 h-5 text-cyan-600" /> Full Name
@@ -154,7 +154,7 @@ const BookAppointment = () => {
             />
           </div>
 
-          {/* Age & Gender */}
+         
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             <div>
               <label className="flex items-center gap-2 text-gray-700 font-medium mb-2 text-sm sm:text-base">
@@ -190,7 +190,7 @@ const BookAppointment = () => {
             </div>
           </div>
 
-          {/* Email */}
+        
           <div>
             <label className="flex items-center gap-2 text-gray-700 font-medium mb-2 text-sm sm:text-base">
               <Mail className="w-5 h-5 text-cyan-600" /> Email Address
@@ -206,7 +206,7 @@ const BookAppointment = () => {
             />
           </div>
 
-          {/* Phone */}
+        
           <div>
             <label className="flex items-center gap-2 text-gray-700 font-medium mb-2 text-sm sm:text-base">
               <Phone className="w-5 h-5 text-cyan-600" /> Phone Number
@@ -222,7 +222,7 @@ const BookAppointment = () => {
             />
           </div>
 
-          {/* Referred By */}
+         
           <div>
             <label className="flex items-center gap-2 text-gray-700 font-medium mb-2 text-sm sm:text-base">
               <User className="w-5 h-5 text-cyan-600" /> Referred By
@@ -237,7 +237,7 @@ const BookAppointment = () => {
             />
           </div>
 
-          {/* Submit */}
+         
           <div className="flex justify-center ">
             <button
               type="submit"

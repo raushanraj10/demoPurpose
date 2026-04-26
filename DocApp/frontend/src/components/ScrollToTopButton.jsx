@@ -10,16 +10,16 @@ const ScrollToTopButton = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Custom smooth scroll function (slower)
+ 
   const smoothScrollToTop = () => {
-    const scrollStep = -window.scrollY / 25; // smaller divisor = slower speed
+    const scrollStep = -window.scrollY / 25; 
     const scrollInterval = setInterval(() => {
       if (window.scrollY !== 0) {
         window.scrollBy(0, scrollStep);
       } else {
         clearInterval(scrollInterval);
       }
-    }, 16); // runs ~60 times per second (60fps)
+    }, 16); 
   };
 
   return show ? (

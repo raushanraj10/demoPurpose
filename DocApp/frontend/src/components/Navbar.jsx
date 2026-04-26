@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Menu, X, Phone, Mail, Clock, MapPin } from "lucide-react";
+import { Menu, X, Phone, Mail, Clock, MapPin, Stethoscope } from "lucide-react";
 import { Link as RouterLink, useLocation } from "react-router-dom";
 import { Link as ScrollLink } from "react-scroll";
 
@@ -21,7 +21,7 @@ const Navbar = () => {
 
   return (
     <nav className="fixed w-full z-50 bg-white/95 backdrop-blur-sm shadow-md">
-      {/* Top bar */}
+    
       <div className="bg-gradient-to-r from-teal-600 to-cyan-600 text-white py-2 hidden md:block">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center text-sm">
@@ -65,31 +65,29 @@ const Navbar = () => {
         </div>
       </div>
 
-      {/* Main Navbar */}
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
-          {/* Logo */}
+         
           <div className="flex items-center">
-            <RouterLink to="/" className="flex items-center group">
-              <div className="bg-gradient-to-r from-teal-600 to-cyan-600 p-2 rounded-lg mr-3 group-hover:scale-110 transition-transform duration-300">
-                <svg
-                  className="w-8 h-8 text-white"
-                  fill="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
-                </svg>
-              </div>
-              <div>
-                <h1 className="text-2xl font-bold text-gray-800 group-hover:text-teal-600 transition-colors duration-300">
-                  Dr. Basu
-                </h1>
-                <p className="text-xs text-gray-600">Healthcare Excellence</p>
-              </div>
-            </RouterLink>
-          </div>
+  <RouterLink to="/" className="flex items-center group">
+    <div className="flex items-center justify-center w-12 h-12 rounded-xl  border border-teal-100 transition-all duration-300 bg-teal-600 group-hover:border-teal-600">
+      <Stethoscope 
+        className="w-7 h-7  transition-colors duration-300 text-white" 
+      />
+    </div>
+    <div className="ml-3">
+      <h1 className="text-2xl font-extrabold tracking-tight text-gray-900 group-hover:text-teal-600 transition-colors duration-300 leading-tight">
+        Dr. Basu
+      </h1>
+      <p className="text-[10px] uppercase tracking-widest font-semibold text-gray-500">
+        Healthcare Excellence
+      </p>
+    </div>
+  </RouterLink>
+</div>
 
-          {/* Only show navigation items and book button if not on book appointment page */}
+          
           {!isBookAppointmentPage && (
             <>
               <div className="hidden lg:flex items-center space-x-1">
@@ -118,7 +116,7 @@ const Navbar = () => {
             </>
           )}
 
-          {/* Mobile menu toggle hidden on book appointment page */}
+         
           {!isBookAppointmentPage && (
             <div className="lg:hidden">
               <button
@@ -132,7 +130,7 @@ const Navbar = () => {
         </div>
       </div>
 
-      {/* Mobile Menu */}
+     
       {isOpen && !isBookAppointmentPage && (
         <div className="lg:hidden bg-white border-t border-gray-200 shadow-lg animate-slideDown">
           <div className="px-4 pt-2 pb-4 space-y-1">

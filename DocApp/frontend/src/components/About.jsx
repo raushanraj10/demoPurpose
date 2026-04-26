@@ -9,6 +9,7 @@ const About = () => {
       title: "Educational Excellence",
       items: [
         "MBBS",
+        "MD",
         "FIIM",
         "FICM",
         "Gold Medalist in Internal Medicine & Critical Care Medicine",
@@ -45,12 +46,12 @@ const About = () => {
 
   return (
     <section id="about" className="relative py-10 bg-gradient-to-b from-white via-gray-50 to-white overflow-hidden">
-      {/* Decorative Background Elements */}
+      
       <div className="absolute top-20 right-0 w-96 h-40 bg-teal-200/30 rounded-full blur-3xl"></div>
       <div className="absolute bottom-20 left-0 w-96 h-40 bg-cyan-200/30 rounded-full blur-3xl"></div>
 
       <div className="relative z-10 container px-6 sm:px-10">
-        {/* Section Header */}
+     
         <div className="text-center mb-20">
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
             Know Your{" "}
@@ -60,23 +61,23 @@ const About = () => {
           </h2>
         </div>
 
-        {/* Profile Image & About Section */}
+       
         <div className="mb-24">
           <div className="bg-white rounded-3xl shadow-xl p-10 lg:p-16 border border-gray-100">
             <div className="flex flex-col lg:flex-row items-center gap-12 mb-16">
-              {/* Doctor Image */}
+            
               <img
                 src={doctorImage}
                 alt="Dr. Basu Kumar Singh"
                 className="w-64 h-80 lg:w-80 lg:h-96 rounded-3xl object-cover shadow-xl border-4 border-white"
               />
-              {/* Doctor Information */}
+              
               <div className="text-center lg:text-left lg:max-w-4xl">
                 <h3 className="text-3xl font-bold text-gray-900 mb-3">Dr. Basu Kumar Singh</h3>
                 <p className="text-gray-700 mb-2 font-medium">
                   Managing Director, Savitri Hospital & Trauma Centre, Lucknow
                 </p>
-                <p className="text-gray-600 mb-2">MBBS, FIIM, FICM (General Physician)</p>
+                <p className="text-gray-600 mb-2">MBBS, MD, FIIM, FICM (General Physician)</p>
                 <p className="text-gray-600 mb-4">
                   Gold Medalist in Internal Medicine & Critical Care Medicine
                 </p>
@@ -88,7 +89,7 @@ const About = () => {
               </div>
             </div>
 
-            {/* Qualifications Grid */}
+          
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-12">
               {qualifications.map((qual, index) => {
                 const Icon = qual.icon;
@@ -120,7 +121,7 @@ const About = () => {
           </div>
         </div>
 
-        {/* Achievements Stats */}
+      
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
           {achievements.map((achievement, index) => {
             const Icon = achievement.icon;

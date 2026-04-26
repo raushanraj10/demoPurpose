@@ -1,27 +1,24 @@
 import React, { useEffect, useState } from "react";
+import gallery1 from "../assets/images/gallery1.jpeg";
+import gallery2 from "../assets/images/gallery2.jpeg";
+import gallery3 from "../assets/images/gallery3.jpeg";
+import gallery4 from "../assets/images/gallery4.jpeg";
+import gallery5 from "../assets/images/gallery5.jpeg";
+import gallery6 from "../assets/images/gallery6.jpeg";
+import gallery7 from "../assets/images/gallery7.jpeg";
 
 
-const galleryImages = [
-  "https://images.pexels.com/photos/7551679/pexels-photo-7551679.jpeg?auto=compress&cs=tinysrgb&w=600",
-  "https://images.pexels.com/photos/8460157/pexels-photo-8460157.jpeg?auto=compress&cs=tinysrgb&w=600",
-  "https://images.pexels.com/photos/3768131/pexels-photo-3768131.jpeg?auto=compress&cs=tinysrgb&w=600",
-  "https://images.pexels.com/photos/7551679/pexels-photo-7551679.jpeg?auto=compress&cs=tinysrgb&w=600",
-  "https://images.pexels.com/photos/8460157/pexels-photo-8460157.jpeg?auto=compress&cs=tinysrgb&w=600",
-  "https://images.pexels.com/photos/3768131/pexels-photo-3768131.jpeg?auto=compress&cs=tinysrgb&w=600",
-  "https://images.pexels.com/photos/7551679/pexels-photo-7551679.jpeg?auto=compress&cs=tinysrgb&w=600",
-  "https://images.pexels.com/photos/8460157/pexels-photo-8460157.jpeg?auto=compress&cs=tinysrgb&w=600"
-];
+const galleryImages = [gallery1,gallery2,gallery3,gallery4,gallery5,gallery6,gallery7];
 
 const Gallery = () => {
   const [activeIndex, setActiveIndex] = useState(null);
   useEffect(() => {
   if (activeIndex !== null) {
-    document.body.style.overflow = "hidden"; // disable background scroll
+    document.body.style.overflow = "hidden"; 
   } else {
-    document.body.style.overflow = "auto"; // restore scroll
+    document.body.style.overflow = "auto"; 
   }
 
-  // cleanup in case the component unmounts
   return () => {
     document.body.style.overflow = "auto";
   };
@@ -30,12 +27,12 @@ const Gallery = () => {
 
   return (
     <section id="gallery" className="relative py-10 bg-gradient-to-br from-white via-gray-100 to-teal-50 overflow-hidden">
-      {/* Background accents */}
+     
       <div className="absolute -top-20 -left-32 w-80 h-80 bg-cyan-300/20 rounded-full blur-3xl"></div>
       <div className="absolute bottom-0 right-0 w-96 h-32 bg-teal-400/20 rounded-full blur-3xl"></div>
 
       <div className="relative z-10 container mx-auto px-6 sm:px-10">
-        {/* Section Header */}
+       
         <div className="text-center mb-14">
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
             Memorable{" "}
@@ -49,7 +46,7 @@ const Gallery = () => {
           </p>
         </div>
 
-        {/* Image Grid */}
+        
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
           {galleryImages.map((img, idx) => (
             <button
@@ -71,11 +68,11 @@ const Gallery = () => {
           ))}
         </div>
 
-        {/* Lightbox Modal */}
+      
         {activeIndex !== null && (
           <div className="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex items-center justify-center p-4">
             <div className="relative">
-              {/* ✕ Close Button */}
+             
               <button
                 onClick={() => setActiveIndex(null)}
                 className="absolute -top-6 -right-6 bg-white text-gray-800 text-2xl font-bold rounded-full w-10 h-10 flex items-center justify-center shadow-lg hover:bg-gray-200 transition"
@@ -84,7 +81,7 @@ const Gallery = () => {
                 &times;
               </button>
 
-              {/* Enlarged Image */}
+              
               <img
                 src={galleryImages[activeIndex]}
                 alt={`Large gallery ${activeIndex + 1}`}
