@@ -9,6 +9,7 @@ import Testimonials from "./components/Testimonials";
 import Contact from "./components/Contact";
 import BookAppointment from "./components/BookAppointment";
 import { Element } from "react-scroll";
+import AskQuery from "./components/AskQuery";
 
 const App = () => {
   return (
@@ -29,6 +30,7 @@ const App = () => {
             }
           />
           <Route path="/bookappointment" element={<BookAppointment />} />
+          <Route path="/contact" element={<AskQuery />} />
         </Route>
       </Routes>
     </BrowserRouter>

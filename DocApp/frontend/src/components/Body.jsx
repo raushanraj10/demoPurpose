@@ -13,7 +13,7 @@ const Body = () => {
       <HelpPopup/>
       <ScrollToTopButton/>
       <Navbar />
-      <main className="flex-grow">
+      <main className="flex-grow ">
         <Outlet/>
       </main>
       <Footer/>

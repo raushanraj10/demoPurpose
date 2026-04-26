@@ -36,7 +36,7 @@ const Home = () => {
                   <div className="w-2.5 h-2.5 sm:w-3 sm:h-3 bg-green-500 rounded-full animate-pulse"></div>
                   <div>
                     
-                    <div className="text-[11px] sm:text-xs text-gray-600">Available 24 X 7</div>
+                    <div className="text-[11px] sm:text-xs font-semibold text-gray-800">Available 24 X 7</div>
                   </div>
                 </div>
               </div>
@@ -75,13 +75,21 @@ const Home = () => {
           </div>
 
           <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center lg:justify-start">
-            <Link to="/bookappointment">
-              <button className="group relative px-8 py-4 bg-gradient-to-r from-teal-500 to-cyan-500 text-white font-semibold rounded-full shadow-lg shadow-teal-500/50 transition-all duration-300 hover:shadow-xl hover:shadow-teal-500/60 hover:scale-105 overflow-hidden">
-              <span className="relative z-10">Book Appointment</span>
-              <div className="absolute inset-0 bg-gradient-to-r from-cyan-500 to-teal-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-            </button> 
-            </Link>           
-          </div>
+  
+  <Link to="/bookappointment">
+    <button className="group relative px-8 py-4 bg-gradient-to-r from-teal-500 to-cyan-500 text-white font-semibold rounded-full shadow-lg shadow-teal-500/50 transition-all duration-300 hover:shadow-xl hover:shadow-teal-500/60 hover:scale-105 overflow-hidden">
+      <span className="relative z-10">Book Appointment</span>
+      <div className="absolute inset-0 bg-gradient-to-r from-cyan-500 to-teal-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+    </button> 
+  </Link>
+
+  <Link to="/contact">
+    <button className="group relative px-8 py-4 bg-transparent border border-cyan-400 text-cyan-200 font-semibold rounded-full shadow-lg transition-all duration-300 hover:bg-cyan-500 hover:text-white hover:scale-105 overflow-hidden">
+      <span className="relative z-10">Ask Your Query</span>
+    </button>
+  </Link>
+
+</div>
         </div>
       </div>
 

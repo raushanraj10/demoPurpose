@@ -34,39 +34,59 @@ const BookAppointment = () => {
     setForm({ ...form, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = async (e) => {
-    e.preventDefault();
-    setIsSending(true);
+  const handleSubmit = (e) => {
+  e.preventDefault();
+  setIsSending(true);
 
-    try {
-      const response = await fetch("http://localhost:5000/api/appointment", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(form),
-      });
+  try {
+    const phoneNumber = "916306335836"; 
 
-      if (response.ok) {
-        toast.success("Appointment booked successfully!");
-        setForm({
-          date: "",
-          timeSlot: "",
-          name: "",
-          email: "",
-          phone: "",
-          age: "",
-          gender: "",
-          referredBy: "",
-        });
-      } else {
-        const data = await response.json();
-        toast.error(data.error || "Failed to book appointment.");
-      }
-    } catch (error) {
-      toast.error("An error occurred. Please try again.",error.message);
-    } finally {
-      setIsSending(false);
-    }
-  };
+    const rawText = `Hello Dr. Basu,
+
+I would like to book an appointment.
+
+Appointment Details:
+Date: ${form.date}
+Time Slot: ${form.timeSlot}
+
+Patient Information:
+Name: ${form.name}
+Age: ${form.age}
+Gender: ${form.gender}
+Phone: ${form.phone}
+Email: ${form.email}
+
+Referred By: ${form.referredBy || "N/A"}
+
+Kindly confirm the appointment at your convenience.
+
+Thank you.`;
+
+    const text = encodeURIComponent(rawText);
+
+    const whatsappURL = `https://wa.me/${phoneNumber}?text=${text}`;
+
+    window.open(whatsappURL, "_blank");
+
+    toast.success("Redirecting to WhatsApp...");
+
+    setForm({
+      date: "",
+      timeSlot: "",
+      name: "",
+      email: "",
+      phone: "",
+      age: "",
+      gender: "",
+      referredBy: "",
+    });
+
+  } catch (error) {
+    toast.error("Something went wrong. Please try again.");
+  } finally {
+    setIsSending(false);
+  }
+};
 
   return (
     <section className="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-teal-50 via-white to-cyan-50 py-24 sm:py-20 md:py-28 lg:py-40 px-4 sm:px-6 md:px-10">
